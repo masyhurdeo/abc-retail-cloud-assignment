@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ABC Retail - trusted consumer electronics for work, home and everyday life.">
+  <title>ABC Retail | Smarter Tech, Made Simple</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="announcement">
+      <span>Free delivery for orders above S$80</span>
+      <span class="announcement-extra">Singapore-wide support · Secure enquiries</span>
+    </div>
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="ABC Retail home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span>ABC <strong>Retail</strong></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="nav-links" aria-expanded="false">
+        <span class="sr-only">Open navigation</span>
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#cloud">Cloud journey</a>
+        <a href="#contact" class="nav-cta">Contact us</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow hero-glow-one"></div>
+      <div class="hero-glow hero-glow-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> Singapore electronics, thoughtfully selected</p>
+          <h1>Smarter technology.<br><em>Made simple.</em></h1>
+          <p class="hero-lead">From work essentials to everyday upgrades, discover reliable electronics backed by friendly local service.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#products">Explore products <span aria-hidden="true">→</span></a>
+            <a class="button button-secondary" href="#cloud">Why we moved to cloud</a>
+          </div>
+          <div class="trust-row" aria-label="Shopping benefits">
+            <div><strong>3</strong><span>Singapore stores</span></div>
+            <div><strong>40+</strong><span>Local team members</span></div>
+            <div><strong>2 yr</strong><span>Selected warranties</span></div>
+          </div>
+        </div>
+        <div class="hero-visual reveal" aria-label="Featured electronics illustration">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="product-stage">
+            <svg class="hero-laptop" viewBox="0 0 520 420" role="img" aria-label="Modern laptop">
+              <defs>
+                <linearGradient id="screen" x1="0" x2="1" y1="0" y2="1">
+                  <stop stop-color="#091a42"/>
+                  <stop offset="0.5" stop-color="#215ce7"/>
+                  <stop offset="1" stop-color="#56c7ff"/>
+                </linearGradient>
+                <linearGradient id="metal" x1="0" x2="1">
+                  <stop stop-color="#edf3fb"/>
+                  <stop offset="0.5" stop-color="#ffffff"/>
+                  <stop offset="1" stop-color="#b9c8da"/>
+                </linearGradient>
+              </defs>
+              <rect x="79" y="42" width="362" height="252" rx="18" fill="#152136"/>
+              <rect x="93" y="56" width="334" height="224" rx="9" fill="url(#screen)"/>
+              <circle cx="260" cy="49" r="3" fill="#6e7b90"/>
+              <path d="M42 302h436l-39 55c-5 7-13 11-22 11H103c-9 0-18-4-23-12z" fill="url(#metal)"/>
+              <path d="M181 302h158l-8 20H188z" fill="#9daec1"/>
+              <path d="M147 357h226" stroke="#73869c" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="330" cy="114" r="60" fill="#fff" opacity=".08"/>
+              <path d="M141 205c38-67 75-52 103-10 25 38 54 39 96-20" fill="none" stroke="#a8e7ff" stroke-width="8" stroke-linecap="round" opacity=".78"/>
+              <circle cx="141" cy="205" r="8" fill="#fff"/>
+              <circle cx="340" cy="175" r="8" fill="#fff"/>
+            </svg>
+          </div>
+          <div class="floating-card card-rating">
+            <span class="card-icon">★</span>
+            <span><strong>4.9 / 5</strong><small>Customer rating</small></span>
+          </div>
+          <div class="floating-card card-cloud">
+            <span class="cloud-dot"></span>
+            <span><strong>Always ready</strong><small>AWS-powered future</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="brands" aria-label="Popular technology categories">
+      <div class="container brand-strip">
+        <span>COMPUTING</span><span>AUDIO</span><span>SMART HOME</span><span>WEARABLES</span><span>IMAGING</span>
+      </div>
+    </section>
+
+    <section class="section products" id="products">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow"><span></span> Featured collection</p>
+            <h2>Technology for every day</h2>
+          </div>
+          <p>Practical, reliable products selected for study, work and play.</p>
+        </div>
+        <div class="filter-bar reveal" role="group" aria-label="Filter products">
+          <button class="filter active" type="button" data-filter="all" aria-pressed="true">All products</button>
+          <button class="filter" type="button" data-filter="computing">Computing</button>
+          <button class="filter" type="button" data-filter="audio">Audio</button>
+          <button class="filter" type="button" data-filter="wearables">Wearables</button>
+          <button class="filter" type="button" data-filter="imaging">Imaging</button>
+        </div>
+        <div class="product-grid" id="product-grid">
+          <article class="product-card reveal" data-category="computing">
+            <div class="product-art art-laptop">
+              <span class="tag">Popular</span>
+              <svg viewBox="0 0 300 220" aria-hidden="true">
+                <rect x="58" y="26" width="184" height="130" rx="10" fill="#1b2941"/>
+                <rect x="68" y="36" width="164" height="110" rx="4" fill="url(#p1)"/>
+                <defs><linearGradient id="p1"><stop stop-color="#2b63e9"/><stop offset="1" stop-color="#75ddff"/></linearGradient></defs>
+                <path d="M32 163h236l-23 30H55z" fill="#e7edf6"/>
+                <path d="M119 163h62l-5 9h-52z" fill="#9bacbf"/>
+              </svg>
+            </div>
+            <div class="product-info">
+              <p class="product-type">Computing</p>
+              <h3>NovaBook Air 14</h3>
+              <p>Lightweight everyday laptop with all-day battery and a vivid 14-inch display.</p>
+              <div class="product-bottom"><strong>S$1,099</strong><button type="button" aria-label="Enquire about NovaBook Air 14">Enquire <span>→</span></button></div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="audio">
+            <div class="product-art art-audio">
+              <span class="tag tag-new">New</span>
+              <svg viewBox="0 0 300 220" aria-hidden="true">
+                <defs><linearGradient id="p2" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#17243f"/><stop offset="1" stop-color="#5073a8"/></linearGradient></defs>
+                <path d="M78 116V92a72 72 0 01144 0v24" fill="none" stroke="#263956" stroke-width="18" stroke-linecap="round"/>
+                <rect x="55" y="101" width="54" height="84" rx="22" fill="url(#p2)"/>
+                <rect x="191" y="101" width="54" height="84" rx="22" fill="url(#p2)"/>
+                <path d="M78 171c12 0 22-10 22-22v-24" fill="none" stroke="#91a9c7" stroke-width="5"/>
+                <path d="M222 171c-12 0-22-10-22-22v-24" fill="none" stroke="#91a9c7" stroke-width="5"/>
+              </svg>
+            </div>
+            <div class="product-info">
+              <p class="product-type">Audio</p>
+              <h3>QuietWave Pro</h3>
+              <p>Wireless noise-cancelling headphones with balanced sound and soft-fit comfort.</p>
+              <div class="product-bottom"><strong>S$249</strong><button type="button" aria-label="Enquire about QuietWave Pro">Enquire <span>→</span></button></div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="wearables">
+            <div class="product-art art-watch">
+              <svg viewBox="0 0 300 220" aria-hidden="true">
+                <defs><linearGradient id="p3" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#15377f"/><stop offset="1" stop-color="#58d5ef"/></linearGradient></defs>
+                <path d="M124 12h52l9 52h-70zM115 157h70l-9 51h-52z" fill="#dbe5f1"/>
+                <rect x="91" y="53" width="118" height="116" rx="32" fill="#142136"/>
+                <rect x="103" y="65" width="94" height="92" rx="23" fill="url(#p3)"/>
+                <circle cx="150" cy="111" r="28" fill="none" stroke="#fff" stroke-width="8" opacity=".9" stroke-dasharray="130 45"/>
+                <path d="M150 111l15-17M150 111l-12 9" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="product-info">
+              <p class="product-type">Wearables</p>
+              <h3>PulseOne Watch</h3>
+              <p>A clear, easy-to-use smartwatch for notifications, activity and everyday planning.</p>
+              <div class="product-bottom"><strong>S$189</strong><button type="button" aria-label="Enquire about PulseOne Watch">Enquire <span>→</span></button></div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="imaging">
+            <div class="product-art art-camera">
+              <span class="tag tag-save">Save S$80</span>
+              <svg viewBox="0 0 300 220" aria-hidden="true">
+                <defs><radialGradient id="p4"><stop stop-color="#6ec8ff"/><stop offset=".45" stop-color="#204d87"/><stop offset="1" stop-color="#0d1525"/></radialGradient></defs>
+                <path d="M69 64h42l12-19h55l13 19h34c13 0 23 10 23 23v79c0 13-10 23-23 23H69c-13 0-23-10-23-23V87c0-13 10-23 23-23z" fill="#26354d"/>
+                <circle cx="151" cy="126" r="54" fill="#111b2b"/>
+                <circle cx="151" cy="126" r="42" fill="url(#p4)"/>
+                <circle cx="205" cy="86" r="8" fill="#5cc9ff"/>
+                <rect x="81" y="47" width="27" height="17" rx="4" fill="#172337"/>
+              </svg>
+            </div>
+            <div class="product-info">
+              <p class="product-type">Imaging</p>
+              <h3>FrameX Mirrorless</h3>
+              <p>Compact 24 MP camera with sharp autofocus for travel, projects and content creation.</p>
+              <div class="product-bottom"><strong>S$899</strong><button type="button" aria-label="Enquire about FrameX Mirrorless">Enquire <span>→</span></button></div>
+            </div>
+          </article>
+        </div>
+        <p class="filter-status" id="filter-status" aria-live="polite">Showing 4 products</p>
+      </div>
+    </section>
+
+    <section class="section cloud-section" id="cloud">
+      <div class="cloud-grid-bg"></div>
+      <div class="container cloud-grid">
+        <div class="cloud-copy reveal">
+          <p class="eyebrow eyebrow-light"><span></span> Our cloud journey</p>
+          <h2>Ready when our customers are.</h2>
+          <p>ABC Retail is exploring AWS Cloud to replace a single ageing office server with a safer, more responsive platform built for growth.</p>
+          <div class="cloud-points">
+            <article>
+              <span class="benefit-icon">↗</span>
+              <div><h3>Scales for busy sales</h3><p>Computing resources can expand during monthly promotions instead of slowing down under higher traffic.</p></div>
+            </article>
+            <article>
+              <span class="benefit-icon">✓</span>
+              <div><h3>More reliable by design</h3><p>Services can operate across separate Availability Zones, reducing dependence on one physical machine.</p></div>
+            </article>
+            <article>
+              <span class="benefit-icon">⌁</span>
+              <div><h3>Protected and monitored</h3><p>Automated backups, individual access control and real-time alarms help the IT team respond earlier.</p></div>
+            </article>
+          </div>
+        </div>
+        <div class="cloud-visual reveal">
+          <div class="cloud-core">
+            <svg viewBox="0 0 100 70" aria-hidden="true"><path d="M24 58h54a18 18 0 003-35 27 27 0 00-51-5 20 20 0 00-6 40z" fill="currentColor"/></svg>
+            <strong>AWS</strong><small>Future-ready platform</small>
+          </div>
+          <div class="cloud-node node-one"><span>01</span>Reliable hosting</div>
+          <div class="cloud-node node-two"><span>02</span>Managed database</div>
+          <div class="cloud-node node-three"><span>03</span>Secure storage</div>
+          <div class="cloud-node node-four"><span>04</span>24/7 monitoring</div>
+          <svg class="connector-lines" viewBox="0 0 600 520" aria-hidden="true">
+            <path d="M300 260C225 190 185 150 115 115M300 260C375 190 415 150 485 115M300 260C225 330 185 370 115 405M300 260C375 330 415 370 485 405"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="section service-section">
+      <div class="container service-grid">
+        <div class="service-card reveal"><span>01</span><h3>Shop with confidence</h3><p>Clear product information and transparent local pricing.</p></div>
+        <div class="service-card reveal"><span>02</span><h3>Local support</h3><p>Friendly help from our Singapore-based retail team.</p></div>
+        <div class="service-card reveal"><span>03</span><h3>Built for growth</h3><p>A stronger online experience as we expand across the region.</p></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <p class="eyebrow"><span></span> Customer enquiries</p>
+          <h2>How can we help?</h2>
+          <p>Ask about a product, store availability or after-sales support. Our team will respond within one business day.</p>
+          <div class="contact-details">
+            <div><span aria-hidden="true">@</span><p><small>Email</small><strong>hello@abcretail.sg</strong></p></div>
+            <div><span aria-hidden="true">⌂</span><p><small>Head office</small><strong>Singapore</strong></p></div>
+            <div><span aria-hidden="true">◷</span><p><small>Support hours</small><strong>Mon–Sat, 10am–7pm</strong></p></div>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="enquiry-form" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required minlength="2" aria-describedby="name-error">
+              <span class="error" id="name-error"></span>
+            </div>
+            <div class="field">
+              <label for="email">Email address</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="email-error">
+              <span class="error" id="email-error"></span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="topic">Enquiry topic</label>
+            <select id="topic" name="topic" required aria-describedby="topic-error">
+              <option value="">Select a topic</option>
+              <option>Product information</option>
+              <option>Store availability</option>
+              <option>Order support</option>
+              <option>Warranty and repairs</option>
+            </select>
+            <span class="error" id="topic-error"></span>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us what you need help with" required minlength="10" aria-describedby="message-error"></textarea>
+            <div class="field-meta"><span class="error" id="message-error"></span><span id="character-count">0 / 300</span></div>
+          </div>
+          <button class="button button-primary submit-button" type="submit">Send enquiry <span aria-hidden="true">→</span></button>
+          <p class="form-success" id="form-success" role="status" tabindex="-1">Thank you! Your prototype enquiry has been validated successfully.</p>
+          <p class="form-note">Prototype only — no personal information is transmitted or stored.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <a class="brand brand-footer" href="#top"><span class="brand-mark">A</span><span>ABC <strong>Retail</strong></span></a>
+      <p>Smarter technology, made simple for Singapore.</p>
+      <p>© 2026 ABC Retail Pte Ltd · Student prototype</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>
